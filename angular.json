@@ -65,10 +65,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "browserTarget": "skilla:build:production"
+              "buildTarget": "skilla:build:production"
             },
             "development": {
-              "browserTarget": "skilla:build:development"
+              "buildTarget": "skilla:build:development"
             }
           },
           "defaultConfiguration": "development"
